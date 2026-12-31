@@ -36,10 +36,10 @@ function contact(event) {
   loading.classList += " modal__overlay--visible";
   emailjs
     .sendForm(
-      "template_j1pqb18",
       "service_lnnqmdm",
+      "template_w5i5fc3",
       event.target,
-      "user_tbLr6NgVbHB4VipT1"
+      "tbLr6NgVbHB4VipT1"
     )
     .then(() => {
       loading.classList.remove("modal__overlay--visible");
